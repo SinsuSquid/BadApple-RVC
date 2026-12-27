@@ -61,4 +61,4 @@ ffmpeg -y -ss 28 -t 12 -i /path/to/BadApple.mp4 -vn -acodec pcm_s16le -ar 44100 
 
 - **Kasane Teto** character & voice bank: Twindrill (ツインドリル) / Oyamano Mayo (小山乃舞世) — [kasaneteto.jp](https://kasaneteto.jp/)
 - **RVC v2 Model**: [`SinsuSquid/Kasane-Teto-UTAU-RVC-v2`](https://huggingface.co/SinsuSquid/Kasane-Teto-UTAU-RVC-v2)
-- **Bad Apple!!**: Alstroemeria Records / nomico / Touhou Project
+- **Bad Apple!!**: Alstroemeria Records / nomico / Touhou Project — [Original PV (YouTube)](https://www.youtube.com/watch?v=FtutLA63Cp8)
