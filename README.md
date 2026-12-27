@@ -12,11 +12,14 @@ A proof-of-concept converting a 12-second clip of **Bad Apple!!** (`00:00:28`–
 
 | MP4 (Audio) | WAV (Lossless) | Description |
 | :--- | :--- | :--- |
-| [`01_input.mp4`](samples/01_input.mp4) | [`01_input.wav`](samples/01_input.wav) | Original 12s *Bad Apple!!* clip (`00:00:28`–`00:00:40`, 44.1 kHz stereo) |
-| [`02_vocals_pre_rvc.mp4`](samples/02_vocals_pre_rvc.mp4) | [`02_vocals_pre_rvc.wav`](samples/02_vocals_pre_rvc.wav) | Isolated vocals from Demucs (`htdemucs`, pre-RVC) |
-| [`03_no_vocals.mp4`](samples/03_no_vocals.mp4) | [`03_no_vocals.wav`](samples/03_no_vocals.wav) | Isolated instrumental backing track (`no_vocals`) |
-| [`04_teto_vocals_post_rvc.mp4`](samples/04_teto_vocals_post_rvc.mp4) | [`04_teto_vocals_post_rvc.wav`](samples/04_teto_vocals_post_rvc.wav) | Converted Kasane Teto vocals (post-RVC v2, mono) |
-| [`05_final_mix.mp4`](samples/05_final_mix.mp4) | [`05_final_mix.wav`](samples/05_final_mix.wav) | Final stereo remix (`Teto 1.25×` + `Instrumental 0.95×`) |
+| https://github.com/user-attachments/assets/30317ffc-ed5d-4cfd-be56-27bb896691e8 | [`01_input.wav`](samples/01_input.wav) | Original 12s *Bad Apple!!* clip (`00:00:28`–`00:00:40`, 44.1 kHz stereo) |
+| https://github.com/user-attachments/assets/98415904-3de9-48eb-81f0-44b92f5dac07 | [`02_vocals_pre_rvc.wav`](samples/02_vocals_pre_rvc.wav) | Isolated vocals from Demucs (`htdemucs`, pre-RVC) |
+| https://github.com/user-attachments/assets/e9010861-cadf-4db8-a45c-9705857ddc6e | [`03_no_vocals.wav`](samples/03_no_vocals.wav) | Isolated instrumental backing track (`no_vocals`) |
+| https://github.com/user-attachments/assets/5727b598-ad7d-4056-8285-ff6baf355cef | [`04_teto_vocals_post_rvc.wav`](samples/04_teto_vocals_post_rvc.wav) | Converted Kasane Teto vocals (post-RVC v2, mono) |
+| https://github.com/user-attachments/assets/6701c7a8-fddc-4ea2-9ad2-65651d691fa6 | [`05_final_mix.wav`](samples/05_final_mix.wav) | Final stereo remix (`Teto 1.25×` + `Instrumental 0.95×`) |
+
+
+
 
 ---
 
