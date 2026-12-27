@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+model/
+separated/
+input_clip.wav
+work_*.wav
